@@ -103,29 +103,29 @@ export const DISTRICT_FEES = [
 ];
 
 export const MOCK_MEAL_DATA: MenuItem[] = [
-      { id: 1, weekday: "T2", mealType: "Sáng", dishName: "Gỏi cuốn ức gà Healthy", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1790443472/goicuonucgahealthy_d71onw.png", price: 100000 },
-      { id: 2, weekday: "T2", mealType: "Trưa", dishName: "Cơm gạo lứt gà sốt tiêu", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1783350993/comgaolutchaucgasottieu_nkvugy.png", price: 100000 },
-      { id: 3, weekday: "T2", mealType: "Chiều", dishName: "Salad ức gà", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779784495/saladucga_nyoryq.png", price: 100000 },
+      { id: 1, weekday: "T2", mealType: "Sáng", dishName: "Salad ức gà", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779784495/saladucga_nyoryq.png", price: 100000 },
+      { id: 2, weekday: "T2", mealType: "Trưa", dishName: "Bún gạo lứt bò xào ớt chuông", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1783350221/bungaolutnuoctuongbokho_ifkkzo.png", price: 100000 },
+      { id: 3, weekday: "T2", mealType: "Chiều", dishName: "Gà áp chảo", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1780851010/ucgaapchaobongcai_qribdw.png", price: 100000 },
 
-      { id: 4, weekday: "T3", mealType: "Sáng", dishName: "Protein bò", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1780469850/boapchaoraucu_n1ste7.png", price: 100000 },
-      { id: 5, weekday: "T3", mealType: "Trưa", dishName: "Cơm gạo lứt bò sốt mật ong", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1791893774/comgaolutbosottieuden_jsy3d3.png", price: 100000 },
-      { id: 6, weekday: "T3", mealType: "Chiều", dishName: "Bò áp chảo bí đỏ", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1781522310/boapchaobido_j985nb.png", price: 100000 },
+      { id: 4, weekday: "T3", mealType: "Sáng", dishName: "Sandwich yến mạch chuối", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1782052728/sandwichucga_fp25vi.png", price: 100000 },
+      { id: 5, weekday: "T3", mealType: "Trưa", dishName: "Cơm gạo lứt heo xào kim chi", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837185/comgaolutheoxaokimchi_hdxaub.png", price: 100000 },
+      { id: 6, weekday: "T3", mealType: "Chiều", dishName: "Đậu hũ nhồi thịt heo sốt nấm", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837185/dauhunhoithitheosotnam_middd0.png", price: 100000 },
 
-      { id: 7, weekday: "T4", mealType: "Sáng", dishName: "Protein cá", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779788184/caapchaoraucu_en3fdn.png", price: 100000 },
-      { id: 8, weekday: "T4", mealType: "Trưa", dishName: "Bún gạo lứt cá basa phi lê khô", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1788850510/bungaolutcabasa_r5ih1p.png", price: 100000 },
-      { id: 9, weekday: "T4", mealType: "Chiều", dishName: "Cá basa phi lê áp chảo", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1781522310/cabasaphileapchao_lobane.png", price: 100000 },
+      { id: 7, weekday: "T4", mealType: "Sáng", dishName: "Khoai lang nghiến, chuối, bắp, yến mạch", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837185/khoailangnghienbapchuoiyenmach_egr7i2.png", price: 100000 },
+      { id: 8, weekday: "T4", mealType: "Trưa", dishName: "Bún gạo lứt mực sốt sa tế", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837509/bungaolutmucsotsate_cmrbja.png", price: 100000 },
+      { id: 9, weekday: "T4", mealType: "Chiều", dishName: "Chả cá đậu hũ sốt sa tế", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837185/chacadauhusotsate_u0kngv.png", price: 100000 },
 
-      { id: 10, weekday: "T5", mealType: "Sáng", dishName: "Salad tôm trứng", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779785646/saladtomtrung_ogzeul.png", price: 100000 },
-      { id: 11, weekday: "T5", mealType: "Trưa", dishName: "Bún gạo lứt tôm trứng khô", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779788787/bungaoluttomtrungv1_tne8rv.png", price: 100000 },
-      { id: 12, weekday: "T5", mealType: "Chiều", dishName: "Tôm áp chảo rau củ", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779788970/tomapchaoraucu_fcuplx.png", price: 100000 },
+      { id: 10, weekday: "T5", mealType: "Sáng", dishName: "Protein luộc", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779784844/PROTEINLUOC_dvzojp.png", price: 100000 },
+      { id: 11, weekday: "T5", mealType: "Trưa", dishName: "Hủ tiếu gạo lứt tôm bằm sốt cà chua", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1790007783/hutieugaolutucgasotcachua_hjvuhu.png", price: 100000 },
+      { id: 12, weekday: "T5", mealType: "Chiều", dishName: "Hoành thánh tôm hấp cải thìa", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837185/hoanhthanhtomhapcaithia_odbl9x.png", price: 100000 },
 
-      { id: 13, weekday: "T6", mealType: "Sáng", dishName: "Protein ức gà", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1780469150/ucgaluocbongcai_unxnyz.png", price: 100000 },
-      { id: 14, weekday: "T6", mealType: "Trưa", dishName: "Cơm gạo lứt cải thảo cuộn ức gà", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1781522310/caithaocuonucga_twqrkc.png", price: 100000 },
-      { id: 15, weekday: "T6", mealType: "Chiều", dishName: "Cải thảo cuộn ức gà áp chảo", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1790678948/ucgacuonrongbienapchao_ut1yj6.png", price: 100000 },
+      { id: 13, weekday: "T6", mealType: "Sáng", dishName: "Salad bò trái cây", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1780469850/saladbo_dz1qyy.png", price: 100000 },
+      { id: 14, weekday: "T6", mealType: "Trưa", dishName: "Cơm gạo lứt gà bằm sốt tiêu", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1790678948/comgaolutgaxaosaot_wwqiep.png", price: 100000 },
+      { id: 15, weekday: "T6", mealType: "Chiều", dishName: "Kimbap gạo lứt ức gà", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837185/kimbapgaolutcaithia_j3hm37.png", price: 100000 },
       
-      { id: 16, weekday: "T7", mealType: "Sáng", dishName: "Protein luộc", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1779784844/PROTEINLUOC_dvzojp.png", price: 100000 },
-      { id: 17, weekday: "T7", mealType: "Trưa", dishName: "Bún gạo lứt chả cá khô", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1781522309/bungaolutchaca_nb38s8.png", price: 100000 },
-      { id: 18, weekday: "T7", mealType: "Chiều", dishName: "Chả cá áp chảo rau củ", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1780851010/chacaapchao_qqnmdc.png", price: 100000 },
+      { id: 16, weekday: "T7", mealType: "Sáng", dishName: "Sandwich yến mạch thịt gà", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1791893774/sandwichtomtrung_qjyssy.png", price: 100000 },
+      { id: 17, weekday: "T7", mealType: "Trưa", dishName: "Cơm gạo lứt thịt gà viên rau củ", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1783350221/comgaolutucgasotnam_ahxwj9.png", price: 100000 },
+      { id: 18, weekday: "T7", mealType: "Chiều", dishName: "Sủi cảo nhân thịt gà", image: "https://res.cloudinary.com/dst8bybiw/image/upload/v1795837185/suicaonhanthitga_tfrgik.png", price: 100000 },
     ];
 
 export const TIME_DELIVERY = [
