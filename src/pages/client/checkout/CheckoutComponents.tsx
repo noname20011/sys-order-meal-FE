@@ -390,7 +390,7 @@ export const PriceBreakdown = ({
           </div>
 
           {/* Promotion / Discount Input box */}
-          {/* <div className="bg-brand-gray-50/50 p-4 rounded-xl border border-brand-gray-100">
+          <div className="bg-brand-gray-50/50 p-4 rounded-xl border border-brand-gray-100">
             <p className="text-brand-gray-900/50 text-[11px] font-bold uppercase tracking-wider mb-2">Mã Khuyến Mãi</p>
             <div className="flex gap-2">
               <input 
@@ -414,7 +414,7 @@ export const PriceBreakdown = ({
             {message.success !== "" && <p className="text-[10px] text-brand-gray-900/45 mt-2 font-medium">
                 <code className="font-mono text-green-600 font-bold bg-brand-orange/5 px-1 rounded">{message.success}</code>
             </p>}
-          </div> */}
+          </div>
 
         </div>
         <div className="flex justify-between items-center pt-4">

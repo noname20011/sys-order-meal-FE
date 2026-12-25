@@ -162,7 +162,8 @@ export function useAppState() {
 
     let discountAmount = 0;
     if (customerData.promote === import.meta.env.VITE_PROMOTE_DISCOUNT_NUMBER) {
-      discountAmount = Number(import.meta.env.VITE_PROMOTE_EXACT_NUMBER);
+      // discountAmount = Number(import.meta.env.VITE_PROMOTE_EXACT_NUMBER);
+      discountAmount = Math.round(pricePackageChosen?.price * userChoosePackage.quantity! * Number(import.meta.env.VITE_PROMOTE_EXACT_PERCENT_WEEKLY));
 
     } else if (customerData.promote === import.meta.env.VITE_PROMOTE_DISCOUNT_PERCENT) {
       discountAmount = Math.round(pricePackageChosen?.price * userChoosePackage.quantity! * Number(import.meta.env.VITE_PROMOTE_EXACT_PERCENT));

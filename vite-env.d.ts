@@ -19,6 +19,7 @@ interface ImportMetaEnv {
   readonly VITE_PROMOTE_EXACT_PERCENT: number;
   readonly VITE_PROMOTE_EXACT_NUMBER: number;
   readonly VITE_GOOGLE_MAPS_API_KEY: string;
+  readonly VITE_PROMOTE_EXACT_PERCENT_WEEKLY: string;
   // thêm các biến khác ở đây
 }
 
